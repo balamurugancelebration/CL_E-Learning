@@ -13,6 +13,7 @@
     /* Semantic Colors */
     --color-coral: #E8745B;
     --color-sage: #6B9B8B;
+    --color-success: #6B9B8B;
     --color-lavender: #9B8BB5;
     --color-purple: #7C5295;
     --color-link: #0D7C8F;
@@ -1105,10 +1106,16 @@ a:not(.btn):hover {
     gap: 8px;
 }
 
-.feature-list li::before {
-    content: '✓';
-    color: var(--color-success);
-    font-weight: 700;
+.feature-list li::before,
+.check-icon {
+    content: '';
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    background-color: var(--color-success);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E") no-repeat center;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E") no-repeat center;
+    mask-size: contain;
 }
 
 @media (max-width: 1024px) {
@@ -1148,6 +1155,24 @@ a:not(.btn):hover {
     text-align: left;
     font-weight: 600;
     background: var(--color-bg);
+}
+
+/* Plan Specific Column Colors */
+.comparison-table th.plan-basic { background: var(--color-taupe); color: var(--color-navy); }
+.comparison-table th.plan-pro { background: var(--color-accent-gold); color: white; }
+.comparison-table th.plan-premium { background: var(--color-primary); color: white; }
+
+.comparison-table td.plan-pro {
+    background: rgba(212, 165, 116, 0.05);
+    font-weight: 600;
+}
+
+.comparison-table td.plan-premium {
+    background: rgba(27, 127, 126, 0.03);
+}
+
+.comparison-table tr:hover td.plan-pro {
+    background: rgba(212, 165, 116, 0.1);
 }
 
 /* Accordion */
@@ -1213,6 +1238,24 @@ a:not(.btn):hover {
     display: flex;
     gap: 16px;
     margin-bottom: 48px;
+}
+
+.contact-icon {
+    width: 32px;
+    height: 32px;
+    color: var(--color-primary);
+    flex-shrink: 0;
+}
+
+.social-icon {
+    width: 24px;
+    height: 24px;
+    color: var(--color-primary);
+    transition: color 200ms ease;
+}
+
+.social-icon:hover {
+    color: var(--color-accent-gold);
 }
 
 @media (max-width: 1024px) {
