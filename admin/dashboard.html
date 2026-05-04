@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Admin LearnForge</title>
+    <link rel="stylesheet" href="css/admin-style.css">
+</head>
+<body>
+    <div class="admin-wrapper">
+        <script src="js/admin-nav.js"></script>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="main-content-inner">
+                <header class="page-header">
+                    <h1 class="page-title">Admin Dashboard</h1>
+                </header>
+
+                <!-- Summary Cards -->
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-label">Total Users</div>
+                        <div class="card-value">12,840</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-label">Total Courses</div>
+                        <div class="card-value">456</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-label">Total Revenue</div>
+                        <div class="card-value">$84,200</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-label">Active Users</div>
+                        <div class="card-value">1,245</div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity / Trends -->
+                <div class="card">
+                    <div class="card-label">Platform Growth (Monthly Trend)</div>
+                    <div id="growth-graph" class="chart-container" style="min-height: 150px;">
+                        <!-- SVG Graph injected via JS -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/admin-logic.js"></script>
+</body>
+</html>

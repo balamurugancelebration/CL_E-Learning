@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutor Dashboard | LearnForge</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/tutor-layout.css">
+</head>
+<body>
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+        <div class="tutor-hamburger">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </div>
+        <a href="dashboard.html" class="mobile-brand">LEARNFORGE</a>
+    </header>
+
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside class="tutor-sidebar">
+        <a href="../index.html" class="tutor-brand">LEARNFORGE</a>
+        <nav class="tutor-nav">
+            <a href="dashboard.html" class="tutor-nav-item active">Dashboard Overview</a>
+            <a href="my-courses.html" class="tutor-nav-item">My Courses</a>
+            <a href="students.html" class="tutor-nav-item">Student Directory</a>
+            <a href="earnings.html" class="tutor-nav-item">Revenue & Earnings</a>
+            <a href="profile.html" class="tutor-nav-item">Instructor Profile</a>
+            <a href="settings.html" class="tutor-nav-item">Account Settings</a>
+        </nav>
+        <div class="tutor-sidebar-footer">
+            <a href="../index.html" class="tutor-nav-item" style="color: var(--color-coral); margin-bottom: 0;">Logout</a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="tutor-main">
+        <header class="tutor-header">
+            <div class="tutor-header-content">
+                <p class="stat-label">Instructor Console</p>
+                <h1 class="h1-heading">Welcome back, Dr. Sarah Miller</h1>
+                <p class="body-regular">Here is what's happening with your courses today.</p>
+            </div>
+            <div class="tutor-header-actions">
+                <a href="course-builder.html" class="btn btn-primary">Create New Course</a>
+            </div>
+        </header>
+
+        <!-- Stats Overview -->
+        <div class="tutor-grid">
+            <div class="stat-card">
+                <p class="stat-label">Total Courses</p>
+                <h3 class="stat-value">12</h3>
+                <p class="caption mt-8" style="color: var(--color-sage);">+2 this month</p>
+            </div>
+            <div class="stat-card">
+                <p class="stat-label">Total Students</p>
+                <h3 class="stat-value">1,482</h3>
+                <p class="caption mt-8" style="color: var(--color-sage);">+15% from last week</p>
+            </div>
+            <div class="stat-card">
+                <p class="stat-label">Monthly Earnings</p>
+                <h3 class="stat-value">$4,290.00</h3>
+                <p class="caption mt-8" style="color: var(--color-primary);">Payout scheduled: May 5</p>
+            </div>
+        </div>
+
+        <!-- Secondary Grid -->
+        <div class="tutor-dashboard-grid mt-32">
+            <!-- Recent Activity -->
+            <div class="tutor-card">
+                <div class="card-title-row">
+                    <h3 class="h4-heading mb-0">Recent Activity</h3>
+                    <a href="#" class="caption" style="color: var(--color-primary); font-weight: 700;">View All Activity</a>
+                </div>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <div class="activity-main">
+                            <span class="activity-title">New Enrollment: Advanced UI/UX Mastery</span>
+                            <span class="activity-meta">Student: James Wilson • 2 minutes ago</span>
+                        </div>
+                        <span class="activity-amount">+$59.00</span>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-main">
+                            <span class="activity-title">New Review Received: React Fundamentals</span>
+                            <span class="activity-meta">Rating: 5 Stars • 1 hour ago</span>
+                        </div>
+                        <span class="activity-meta">Excellent!</span>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-main">
+                            <span class="activity-title">Course Milestone Reached</span>
+                            <span class="activity-meta">100 Students Enrolled: Node.js Design Patterns</span>
+                        </div>
+                        <span class="status-pill status-published" style="background: var(--color-accent-gold); color: white;">Milestone</span>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-main">
+                            <span class="activity-title">Payout Processed</span>
+                            <span class="activity-meta">Transaction ID: LF-98210 • Yesterday</span>
+                        </div>
+                        <span class="activity-meta" style="font-weight: 600;">$3,840.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="tutor-card">
+                <h3 class="h4-heading">Quick Actions</h3>
+                <div class="d-flex flex-column gap-16 mt-24">
+                    <a href="course-builder.html" class="btn btn-secondary-outline w-100" style="justify-content: center; padding: 16px;">New Course Draft</a>
+                    <a href="students.html" class="btn btn-secondary-outline w-100" style="justify-content: center; padding: 16px;">Review Students</a>
+                    <a href="earnings.html" class="btn btn-secondary-outline w-100" style="justify-content: center; padding: 16px;">Financial Report</a>
+                    <a href="settings.html" class="btn btn-secondary-outline w-100" style="justify-content: center; padding: 16px;">Help & Support</a>
+                </div>
+                
+                <div class="mt-32 p-24" style="background: var(--color-bg); border-radius: 8px;">
+                    <p class="h6-heading mb-8">Platform Tip</p>
+                    <p class="caption mb-0">Engagement is up 20% in courses with quizzes. Add a quiz to your new course to boost student retention.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/tutor-logic.js"></script>
+</body>
+</html>

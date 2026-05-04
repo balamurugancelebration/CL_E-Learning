@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics | Admin LearnForge</title>
+    <link rel="stylesheet" href="css/admin-style.css">
+</head>
+<body>
+    <div class="admin-wrapper">
+        <script src="js/admin-nav.js"></script>
+
+        <main class="main-content">
+            <div class="main-content-inner">
+                <header class="page-header">
+                    <h1 class="page-title">Platform Analytics</h1>
+                </header>
+
+                <div class="card-grid">
+                    <!-- User Growth -->
+                    <div class="card" style="grid-column: span 2;">
+                        <div class="card-label">User Growth Trend (Last 6 Months)</div>
+                        <div id="user-growth-detailed" class="chart-container" style="min-height: 150px;">
+                            <!-- SVG Graph injected via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Course Enrollments -->
+                    <div class="card">
+                        <div class="card-label">Top Categories</div>
+                        <div class="chart-container">
+                            <div class="chart-bar-row">
+                                <div class="chart-bar-label"><span>Development</span><span>45%</span></div>
+                                <div class="chart-bar-bg"><div class="chart-bar-fill" style="width: 45%; background: #1B7F7E;"></div></div>
+                            </div>
+                            <div class="chart-bar-row">
+                                <div class="chart-bar-label"><span>Design</span><span>30%</span></div>
+                                <div class="chart-bar-bg"><div class="chart-bar-fill" style="width: 30%; background: #7C5295;"></div></div>
+                            </div>
+                            <div class="chart-bar-row">
+                                <div class="chart-bar-label"><span>Business</span><span>25%</span></div>
+                                <div class="chart-bar-bg"><div class="chart-bar-fill" style="width: 25%; background: #D4A574;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-label">Revenue Performance (Monthly)</div>
+                    <div id="revenue-detailed" class="chart-container" style="min-height: 150px;">
+                        <!-- SVG Graph injected via JS -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/admin-logic.js"></script>
+</body>
+</html>

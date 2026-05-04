@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Learning | LearnForge Student</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/student-layout.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <script src="js/navigation.js"></script>
+
+    <div class="student-wrapper">
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="welcome-text">
+                    <h1 class="h1-heading" style="margin: 0;">My Learning Journey</h1>
+                    <p class="body-large" style="color: var(--color-gray-dark);">You've spent 24 hours learning this week. Keep it up!</p>
+                </div>
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=Alex+Johnson&background=1B7F7E&color=fff" alt="User Avatar" class="user-avatar" style="width: 44px; height: 44px;">
+                </div>
+            </header>
+
+            <!-- Filter Tabs -->
+            <div class="d-flex gap-32 mb-40" style="border-bottom: 1px solid var(--color-border-soft);">
+                <button class="tab-btn active" style="padding: var(--spacing-16) 0; background: none; border: none; border-bottom: 3px solid var(--color-primary); color: var(--color-primary); font-weight: 700; cursor: pointer;">Enrolled (4)</button>
+                <button class="tab-btn" style="padding: var(--spacing-16) 0; background: none; border: none; border-bottom: 3px solid transparent; color: var(--color-gray-medium); font-weight: 600; cursor: pointer;">Completed (12)</button>
+                <button class="tab-btn" style="padding: var(--spacing-16) 0; background: none; border: none; border-bottom: 3px solid transparent; color: var(--color-gray-medium); font-weight: 600; cursor: pointer;">Archived</button>
+            </div>
+
+            <!-- Learning Grid - Full Desktop (2 columns on wide screens, very detailed cards) -->
+            <div class="grid grid-cols-2" style="gap: var(--spacing-32);">
+                <!-- Card 1 -->
+                <div class="card p-0 overflow-hidden" style="display: flex; flex-direction: column;">
+                    <div class="card-img-container" style="position: relative;">
+                        <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=800&q=80" style="width: 100%; height: 220px; object-fit: cover;" alt="Course">
+                        <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 20px; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); color: white;">
+                            <span class="badge badge-purple mb-8">DESIGN</span>
+                            <h3 class="h3-heading" style="color: white; margin: 0;">Advanced UI/UX Mastery</h3>
+                        </div>
+                    </div>
+                    <div style="padding: var(--spacing-32);">
+                        <div class="d-flex justify-content-between align-items-center mb-16">
+                            <p class="body-small" style="font-weight: 600;">Overall Progress</p>
+                            <span class="h4-heading" style="margin: 0; color: var(--color-primary);">65%</span>
+                        </div>
+                        <div class="progress-container mb-24" style="height: 10px;">
+                            <div class="progress-bar" style="width: 65%;"></div>
+                        </div>
+                        <div class="d-flex gap-16 mb-32">
+                            <div style="flex: 1; padding: 16px; background: var(--color-bg); border-radius: 8px; text-align: center;">
+                                <p class="caption mb-4">Lessons</p>
+                                <p class="h4-heading" style="margin: 0;">24/40</p>
+                            </div>
+                            <div style="flex: 1; padding: 16px; background: var(--color-bg); border-radius: 8px; text-align: center;">
+                                <p class="caption mb-4">Quiz Score</p>
+                                <p class="h4-heading" style="margin: 0;">92%</p>
+                            </div>
+                        </div>
+                        <div class="card-action-row">
+                            <div class="d-flex align-items-center gap-12">
+                                <img src="https://ui-avatars.com/api/?name=Instructor&background=D4A574&color=fff" style="width: 32px; height: 32px; border-radius: 50%;" alt="Inst">
+                                <p class="caption">Instructor: Alex Johnson</p>
+                            </div>
+                            <a href="lesson.html" class="btn btn-primary">Continue Learning</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card p-0 overflow-hidden" style="display: flex; flex-direction: column;">
+                    <div class="card-img-container" style="position: relative;">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" style="width: 100%; height: 220px; object-fit: cover;" alt="Course">
+                        <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 20px; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); color: white;">
+                            <span class="badge badge-teal mb-8">DEVELOPMENT</span>
+                            <h3 class="h3-heading" style="color: white; margin: 0;">Full-Stack Web Development</h3>
+                        </div>
+                    </div>
+                    <div style="padding: var(--spacing-32);">
+                        <div class="d-flex justify-content-between align-items-center mb-16">
+                            <p class="body-small" style="font-weight: 600;">Overall Progress</p>
+                            <span class="h4-heading" style="margin: 0; color: var(--color-primary);">12%</span>
+                        </div>
+                        <div class="progress-container mb-24" style="height: 10px;">
+                            <div class="progress-bar" style="width: 12%;"></div>
+                        </div>
+                        <div class="d-flex gap-16 mb-32">
+                            <div style="flex: 1; padding: 16px; background: var(--color-bg); border-radius: 8px; text-align: center;">
+                                <p class="caption mb-4">Lessons</p>
+                                <p class="h4-heading" style="margin: 0;">2/40</p>
+                            </div>
+                            <div style="flex: 1; padding: 16px; background: var(--color-bg); border-radius: 8px; text-align: center;">
+                                <p class="caption mb-4">Quiz Score</p>
+                                <p class="h4-heading" style="margin: 0;">N/A</p>
+                            </div>
+                        </div>
+                        <div class="card-action-row">
+                            <div class="d-flex align-items-center gap-12">
+                                <img src="https://ui-avatars.com/api/?name=Sarah+Miller&background=1B7F7E&color=fff" style="width: 32px; height: 32px; border-radius: 50%;" alt="Inst">
+                                <p class="caption">Instructor: Sarah Miller</p>
+                            </div>
+                            <a href="lesson.html" class="btn btn-primary">Continue Learning</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/student-logic.js"></script>
+</body>
+</html>

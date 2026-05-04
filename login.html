@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | LearnForge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="background: var(--color-bg); min-height: 100vh; display: flex; flex-direction: column;">
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">LearnForge</a>
+            <button class="menu-toggle" id="menu-toggle">
+                <span style="font-size: 24px;">☰</span>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <div class="flex items-center gap-8" style="margin-left: 16px;">
+                    <a href="login.html" class="btn btn-ghost btn-sm active">Login</a>
+                    <a href="signup.html" class="btn btn-primary btn-sm">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main style="flex: 1; display: flex; align-items: center; justify-content: center; padding: 40px var(--spacing-16);">
+        <div class="card card-form" style="width: 100%; max-width: 400px;">
+            <h2 class="text-center mb-8">Welcome Back</h2>
+            <p class="text-center mb-24" style="color: var(--color-gray-medium); font-size: 14px;">Log in to access your e-learning dashboard</p>
+            
+            <form id="login-form">
+                <div class="form-group">
+                    <label class="form-label required">Email Address</label>
+                    <input type="email" class="form-input" placeholder="name@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label required">Password</label>
+                    <input type="password" class="form-input" placeholder="••••••••" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label required">Select Your Role</label>
+                    <select id="role-select" class="form-input" required>
+                        <option value="" disabled selected>Choose a role...</option>
+                        <option value="student">Student</option>
+                        <option value="tutor">Tutor</option>
+                        <option value="admin">Administrator</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="btn btn-primary w-full mt-24">Sign In</button>
+            </form>
+
+            <p class="text-center mt-24" style="font-size: 14px; color: var(--color-text-muted);">
+                Don't have an account? <a href="signup.html" style="color: var(--color-primary); font-weight: 600;">Sign up</a>
+            </p>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+    <script>
+        document.getElementById('login-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const role = document.getElementById('role-select').value;
+            if (role) {
+                login(role);
+            }
+        });
+    </script>
+</body>
+</html>

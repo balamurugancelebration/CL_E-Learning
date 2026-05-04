@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Builder | LearnForge Tutor</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/tutor-layout.css">
+</head>
+<body>
+    <header class="mobile-header">
+        <div class="tutor-hamburger">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </div>
+        <a href="dashboard.html" class="mobile-brand">LEARNFORGE</a>
+    </header>
+    <div class="sidebar-overlay"></div>
+    <aside class="tutor-sidebar">
+        <a href="../index.html" class="tutor-brand">LEARNFORGE</a>
+        <nav class="tutor-nav">
+            <a href="dashboard.html" class="tutor-nav-item">Dashboard Overview</a>
+            <a href="my-courses.html" class="tutor-nav-item">My Courses</a>
+            <a href="students.html" class="tutor-nav-item">Student Directory</a>
+            <a href="earnings.html" class="tutor-nav-item">Revenue & Earnings</a>
+            <a href="profile.html" class="tutor-nav-item">Instructor Profile</a>
+            <a href="settings.html" class="tutor-nav-item">Account Settings</a>
+        </nav>
+        <div style="padding: 0 16px; margin-top: auto;">
+            <a href="../index.html" class="tutor-nav-item" style="border-top: 1px solid var(--color-border-soft); border-radius: 0; margin: 0;">Logout</a>
+        </div>
+    </aside>
+
+    <main class="tutor-main">
+        <header class="tutor-header">
+            <div class="tutor-header-content">
+                <h1 class="h1-heading">Course Builder</h1>
+                <p class="body-regular">Design your curriculum and upload learning materials.</p>
+            </div>
+            <div class="tutor-header-actions d-flex gap-16">
+                <button class="btn btn-secondary-outline" onclick="saveCourse(event)">Save Draft</button>
+                <button class="btn btn-primary" onclick="saveCourse(event)">Publish Course</button>
+            </div>
+        </header>
+
+        <form onsubmit="saveCourse(event)">
+            <!-- Step 1: Basic Information -->
+            <div class="tutor-card mb-32">
+                <h3 class="h4-heading mb-24">1. Basic Information</h3>
+                <div class="form-grid">
+                    <div class="tutor-form-group full-width">
+                        <label class="tutor-label">Course Title *</label>
+                        <input type="text" name="course-title" class="tutor-input" placeholder="e.g. Mastering Digital Marketing" required>
+                    </div>
+                    <div class="tutor-form-group full-width">
+                        <label class="tutor-label">Short Description</label>
+                        <textarea class="tutor-textarea" placeholder="Provide a compelling summary of the course..."></textarea>
+                    </div>
+                    <div class="tutor-form-group">
+                        <label class="tutor-label">Category</label>
+                        <select class="tutor-select">
+                            <option>Design</option>
+                            <option>Development</option>
+                            <option>Business</option>
+                            <option>Data Science</option>
+                            <option>Marketing</option>
+                        </select>
+                    </div>
+                    <div class="tutor-form-group">
+                        <label class="tutor-label">Target Level</label>
+                        <select class="tutor-select">
+                            <option>Beginner</option>
+                            <option>Intermediate</option>
+                            <option>Advanced</option>
+                            <option>All Levels</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 2: Course Media -->
+            <div class="tutor-card mb-32">
+                <h3 class="h4-heading mb-24">2. Course Media</h3>
+                <div class="tutor-form-group">
+                    <label class="tutor-label">Course Thumbnail</label>
+                    <div style="border: 2px dashed var(--color-border-soft); border-radius: 8px; padding: 48px; text-align: center; background: var(--color-bg);">
+                        <p class="body-regular mb-16">Drag and drop your thumbnail image here</p>
+                        <p class="caption mb-24">Supports: JPG, PNG (Recommended size: 1280x720)</p>
+                        <button type="button" class="btn btn-secondary-outline btn-sm">Select File</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 3: Lesson Builder -->
+            <div class="tutor-card mb-32">
+                <div class="card-title-row">
+                    <h3 class="h4-heading mb-0">3. Curriculum (Lessons)</h3>
+                    <button type="button" class="btn btn-primary btn-sm" onclick="addLesson()">Add New Lesson</button>
+                </div>
+                
+                <div id="lessons-container">
+                    <!-- Lessons will be injected here -->
+                    <div class="builder-item">
+                        <div class="builder-header">
+                            <h4 class="h5-heading mb-0">Lesson 1: Introduction</h4>
+                        </div>
+                        <div class="form-grid">
+                            <div class="tutor-form-group full-width">
+                                <label class="tutor-label">Lesson Title</label>
+                                <input type="text" class="tutor-input" value="Welcome to the Course">
+                            </div>
+                            <div class="tutor-form-group full-width">
+                                <label class="tutor-label">Video URL</label>
+                                <input type="url" class="tutor-input" value="https://vimeo.com/example-video">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 4: Quiz Builder -->
+            <div class="tutor-card mb-32">
+                <div class="card-title-row">
+                    <h3 class="h4-heading mb-0">4. Knowledge Assessment (Quiz)</h3>
+                    <button type="button" class="btn btn-secondary-outline btn-sm" onclick="addQuestion()" style="border-color: var(--color-accent-gold); color: var(--color-accent-gold);">Add Question</button>
+                </div>
+                
+                <div id="quiz-container">
+                    <!-- Questions will be injected here -->
+                </div>
+                
+                <div id="empty-quiz" style="padding: 24px; text-align: center; border: 1px solid var(--color-bg); border-radius: 8px;">
+                    <p class="caption mb-0">No questions added yet. Quizzes help students validate their learning.</p>
+                </div>
+            </div>
+
+            <div class="mt-32 p-32 d-flex justify-between align-center" style="background: var(--color-surface); border-top: 1px solid var(--color-border-soft);">
+                <p class="caption mb-0">All changes are automatically saved to drafts.</p>
+                <div class="d-flex gap-16">
+                    <button type="button" class="btn btn-secondary-outline" onclick="location.href='my-courses.html'">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Publish Course Content</button>
+                </div>
+            </div>
+        </form>
+    </main>
+
+    <script src="js/tutor-logic.js"></script>
+</body>
+</html>

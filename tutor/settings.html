@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Settings | LearnForge Tutor</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/tutor-layout.css">
+</head>
+
+<body>
+    <header class="mobile-header">
+        <div class="tutor-hamburger">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </div>
+        <a href="dashboard.html" class="mobile-brand">LEARNFORGE</a>
+    </header>
+    <div class="sidebar-overlay"></div>
+    <aside class="tutor-sidebar">
+        <a href="../index.html" class="tutor-brand">LEARNFORGE</a>
+        <nav class="tutor-nav">
+            <a href="dashboard.html" class="tutor-nav-item">Dashboard Overview</a>
+            <a href="my-courses.html" class="tutor-nav-item">My Courses</a>
+            <a href="students.html" class="tutor-nav-item">Student Directory</a>
+            <a href="earnings.html" class="tutor-nav-item">Revenue & Earnings</a>
+            <a href="profile.html" class="tutor-nav-item">Instructor Profile</a>
+            <a href="settings.html" class="tutor-nav-item active">Account Settings</a>
+        </nav>
+        <div style="padding: 0 16px; margin-top: auto;">
+            <a href="../index.html" class="tutor-nav-item"
+                style="border-top: 1px solid var(--color-border-soft); border-radius: 0; margin: 0;">Logout</a>
+        </div>
+    </aside>
+
+    <main class="tutor-main">
+        <header class="tutor-header">
+            <div class="tutor-header-content">
+                <h1 class="h1-heading">Account Settings</h1>
+                <p class="body-regular">Configure your preferences and security options.</p>
+            </div>
+        </header>
+
+        <div class="form-card mx-auto">
+            <!-- Account Settings -->
+            <div class="tutor-card mb-32">
+                <h3 class="h4-heading mb-24">General Settings</h3>
+                <div class="form-grid">
+                    <div class="tutor-form-group">
+                        <label class="tutor-label">Login Email</label>
+                        <input type="email" class="tutor-input" value="sarah.miller@university.edu">
+                    </div>
+                    <div class="tutor-form-group">
+                        <label class="tutor-label">Phone Number</label>
+                        <input type="tel" class="tutor-input" value="+1 (555) 000-0000">
+                    </div>
+                    <div class="tutor-form-group">
+                        <label class="tutor-label">Language</label>
+                        <select class="tutor-select">
+                            <option>English (US)</option>
+                            <option>English (UK)</option>
+                            <option>Spanish</option>
+                            <option>French</option>
+                        </select>
+                    </div>
+                    <div class="tutor-form-group">
+                        <label class="tutor-label">Timezone</label>
+                        <select class="tutor-select">
+                            <option>UTC -05:00 (Eastern Time)</option>
+                            <option>UTC -08:00 (Pacific Time)</option>
+                            <option>UTC +00:00 (London)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Payout Settings -->
+            <div class="tutor-card mb-32">
+                <h3 class="h4-heading mb-24">Payout Preferences</h3>
+                <div class="p-24 mb-24" style="background: var(--color-bg); border-radius: 8px;">
+                    <p class="caption mb-16"
+                        style="text-transform: uppercase; font-weight: 700; color: var(--color-navy);">Current Method
+                    </p>
+                    <div class="responsive-flex justify-content-between align-items-center">
+                        <div>
+                            <p class="body-regular mb-4" style="font-weight: 600;">Bank Transfer (ACH)</p>
+                            <p class="caption mb-0">Ending in **** 4291 • Sarah Miller</p>
+                        </div>
+                        <button class="btn btn-secondary-outline btn-sm">Change Method</button>
+                    </div>
+                </div>
+                <div class="tutor-form-group">
+                    <label class="tutor-label">Payout Threshold</label>
+                    <select class="tutor-select">
+                        <option>$100.00 (Default)</option>
+                        <option>$500.00</option>
+                        <option>$1,000.00</option>
+                    </select>
+                    <p class="caption mt-8">Payments are processed on the 1st and 15th of each month.</p>
+                </div>
+            </div>
+
+            <!-- Security Settings -->
+            <div class="tutor-card">
+                <h3 class="h4-heading mb-24">Security & Authentication</h3>
+                <div class="tutor-form-group">
+                    <label class="tutor-label">Change Password</label>
+                    <div class="responsive-flex">
+                        <input type="password" class="tutor-input" placeholder="Current password">
+                        <input type="password" class="tutor-input" placeholder="New password">
+                    </div>
+                    <button class="btn btn-secondary-outline mt-16">Update Password</button>
+                </div>
+
+                <div class="mt-32 pt-24" style="border-top: 1px solid var(--color-border-soft);">
+                    <div class="responsive-flex justify-content-between align-items-center">
+                        <div>
+                            <p class="body-regular mb-4" style="font-weight: 600;">Two-Factor Authentication</p>
+                            <p class="caption mb-0">Add an extra layer of security to your account.</p>
+                        </div>
+                        <button class="btn btn-secondary-outline btn-sm"
+                            style="color: var(--color-sage); border-color: var(--color-sage);">Enable 2FA</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-32 p-24 settings-footer d-flex justify-content-between align-items-center"
+                style="background: var(--color-surface); border-top: 1px solid var(--color-border-soft); border-radius: 8px;">
+
+                <div class="responsive-flex">
+                    <button class="btn btn-secondary-outline">Discard Changes</button>
+                    <button class="btn btn-primary">Save Settings</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/tutor-logic.js"></script>
+</body>
+
+</html>

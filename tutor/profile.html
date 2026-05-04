@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instructor Profile | LearnForge Tutor</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/tutor-layout.css">
+</head>
+<body>
+    <header class="mobile-header">
+        <div class="tutor-hamburger">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </div>
+        <a href="dashboard.html" class="mobile-brand">LEARNFORGE</a>
+    </header>
+    <div class="sidebar-overlay"></div>
+    <aside class="tutor-sidebar">
+        <a href="../index.html" class="tutor-brand">LEARNFORGE</a>
+        <nav class="tutor-nav">
+            <a href="dashboard.html" class="tutor-nav-item">Dashboard Overview</a>
+            <a href="my-courses.html" class="tutor-nav-item">My Courses</a>
+            <a href="students.html" class="tutor-nav-item">Student Directory</a>
+            <a href="earnings.html" class="tutor-nav-item">Revenue & Earnings</a>
+            <a href="profile.html" class="tutor-nav-item active">Instructor Profile</a>
+            <a href="settings.html" class="tutor-nav-item">Account Settings</a>
+        </nav>
+        <div style="padding: 0 16px; margin-top: auto;">
+            <a href="../index.html" class="tutor-nav-item" style="border-top: 1px solid var(--color-border-soft); border-radius: 0; margin: 0;">Logout</a>
+        </div>
+    </aside>
+
+    <main class="tutor-main">
+        <header class="tutor-header">
+            <div class="tutor-header-content">
+                <h1 class="h1-heading">Instructor Profile</h1>
+                <p class="body-regular">Manage your public identity and credentials.</p>
+            </div>
+            <div class="tutor-header-actions">
+                <button class="btn btn-primary">Save Profile</button>
+            </div>
+        </header>
+
+        <div class="tutor-profile-grid">
+            <!-- Profile Photo Placeholder -->
+            <div class="tutor-card text-center profile-photo-card">
+                <div style="width: 120px; height: 120px; background: var(--color-taupe); border-radius: 50%; margin: 0 auto 24px; display: flex; align-items: center; justify-content: center;">
+                    <span style="font-family: var(--font-secondary); font-size: 48px; font-weight: 700; color: var(--color-navy);">SM</span>
+                </div>
+                <h3 class="h4-heading mb-8">Dr. Sarah Miller</h3>
+                <p class="caption mb-24">Senior UI/UX Designer & Educator</p>
+                <button class="btn btn-secondary-outline btn-sm w-100">Upload New Photo</button>
+                <button class="btn btn-danger btn-sm w-100 mt-16" style="background: transparent; color: var(--color-coral); border: none; box-shadow: none;">Remove Photo</button>
+            </div>
+
+            <!-- Profile Form -->
+            <div class="tutor-card">
+                <h3 class="h4-heading mb-24">Personal Details</h3>
+                <form>
+                    <div class="form-grid">
+                        <div class="tutor-form-group">
+                            <label class="tutor-label">First Name</label>
+                            <input type="text" class="tutor-input" value="Sarah">
+                        </div>
+                        <div class="tutor-form-group">
+                            <label class="tutor-label">Last Name</label>
+                            <input type="text" class="tutor-input" value="Miller">
+                        </div>
+                        <div class="tutor-form-group full-width">
+                            <label class="tutor-label">Professional Headline</label>
+                            <input type="text" class="tutor-input" value="Senior UI/UX Designer & Educator with 10+ years of experience">
+                        </div>
+                        <div class="tutor-form-group full-width">
+                            <label class="tutor-label">Biography</label>
+                            <textarea class="tutor-textarea">Passionate about teaching modern design principles. I've helped over 50,000 students worldwide transition into creative careers through structured, project-based learning.</textarea>
+                        </div>
+                        <div class="tutor-form-group">
+                            <label class="tutor-label">Primary Expertise</label>
+                            <select class="tutor-select">
+                                <option selected>Design & Creative</option>
+                                <option>Software Development</option>
+                                <option>Business & Strategy</option>
+                                <option>Marketing</option>
+                            </select>
+                        </div>
+                        <div class="tutor-form-group">
+                            <label class="tutor-label">Website URL</label>
+                            <input type="url" class="tutor-input" placeholder="https://sarahmiller.design">
+                        </div>
+                    </div>
+
+                    <div class="mt-32 pt-24" style="border-top: 1px solid var(--color-border-soft);">
+                        <h3 class="h4-heading mb-24">Social Links</h3>
+                        <div class="form-grid">
+                            <div class="tutor-form-group">
+                                <label class="tutor-label">LinkedIn</label>
+                                <input type="url" class="tutor-input" placeholder="https://linkedin.com/in/...">
+                            </div>
+                            <div class="tutor-form-group">
+                                <label class="tutor-label">Twitter/X</label>
+                                <input type="url" class="tutor-input" placeholder="https://twitter.com/...">
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/tutor-logic.js"></script>
+</body>
+</html>

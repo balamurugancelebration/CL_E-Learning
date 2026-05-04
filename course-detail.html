@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Details | LearnForge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">LearnForge</a>
+            <button class="menu-toggle" id="menu-toggle">
+                <span style="font-size: 24px;">☰</span>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <div class="flex items-center gap-8" style="margin-left: 16px;">
+                    <a href="login.html" class="btn btn-ghost btn-sm">Login</a>
+                    <a href="signup.html" class="btn btn-primary btn-sm">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Course Header -->
+    <!-- Course Header -->
+    <header class="page-header" style="background: var(--color-navy); color: #FFFFFF; text-align: left;">
+        <div class="container">
+            <div class="grid grid-cols-2 gap-32 items-center">
+                <div class="fade-in">
+                    <div class="flex gap-8 mb-16" style="font-size: 14px; opacity: 0.8;">
+                        <a href="index.html">Home</a> / <a href="courses.html">Courses</a> / Details
+                    </div>
+                    <span class="badge badge-teal mb-16">Development</span>
+                    <h1 style="color: #FFFFFF; font-size: 40px; margin-bottom: 16px;">Advanced Full-Stack Web Development</h1>
+                    <p style="font-size: 18px; opacity: 0.9; margin-bottom: 24px; color: #FFFFFF; max-width: 100%;">Master the art of building scalable, modern web applications from scratch using React, Node.js, and PostgreSQL.</p>
+                    <div class="flex items-center gap-24" style="font-size: 14px;">
+                        <span>⭐ 4.9 (2,450 ratings)</span>
+                        <span>👥 15,200 students enrolled</span>
+                        <span>🕒 Last updated 10/2026</span>
+                    </div>
+                </div>
+                <div class="fade-in" style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--color-shadow-lg);" alt="Course Image">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main style="padding: 64px 0;">
+        <div class="container">
+            <div class="grid grid-tablet-1" style="grid-template-columns: 2fr 1fr; gap: 48px;">
+                <!-- Left: Info -->
+                <div class="fade-in">
+                    <section class="mb-48">
+                        <h2 class="mb-24">What you'll learn</h2>
+                        <div class="card p-32" style="background: #FFFFFF;">
+                            <div class="grid grid-cols-2 grid-tablet-1 gap-24">
+                                <div class="flex gap-12 items-start">
+                                    <span style="color: var(--color-success); font-weight: bold; font-size: 18px;">✓</span>
+                                    <span style="font-size: 15px; color: var(--color-text-secondary);">Build production-ready React apps with advanced hooks</span>
+                                </div>
+                                <div class="flex gap-12 items-start">
+                                    <span style="color: var(--color-success); font-weight: bold; font-size: 18px;">✓</span>
+                                    <span style="font-size: 15px; color: var(--color-text-secondary);">Master Node.js & Express for robust backend systems</span>
+                                </div>
+                                <div class="flex gap-12 items-start">
+                                    <span style="color: var(--color-success); font-weight: bold; font-size: 18px;">✓</span>
+                                    <span style="font-size: 15px; color: var(--color-text-secondary);">Architect scalable databases with PostgreSQL & Sequelize</span>
+                                </div>
+                                <div class="flex gap-12 items-start">
+                                    <span style="color: var(--color-success); font-weight: bold; font-size: 18px;">✓</span>
+                                    <span style="font-size: 15px; color: var(--color-text-secondary);">Automate deployments with AWS & Netlify CI/CD</span>
+                                </div>
+                                <div class="flex gap-12 items-start">
+                                    <span style="color: var(--color-success); font-weight: bold; font-size: 18px;">✓</span>
+                                    <span style="font-size: 15px; color: var(--color-text-secondary);">Advanced state management using Redux Toolkit</span>
+                                </div>
+                                <div class="flex gap-12 items-start">
+                                    <span style="color: var(--color-success); font-weight: bold; font-size: 18px;">✓</span>
+                                    <span style="font-size: 15px; color: var(--color-text-secondary);">Implementation of JWT & OAuth security protocols</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="mb-48">
+                        <h2 class="mb-24">Course Content</h2>
+                        <div class="curriculum">
+                            <div class="accordion-item mb-8">
+                                <button class="accordion-header">
+                                    Section 1: Introduction to Web Development
+                                    <span class="accordion-icon">▼</span>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>History of the web, tools of the trade, and setting up your environment.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item mb-8">
+                                <button class="accordion-header">
+                                    Section 2: Mastering Frontend with React
+                                    <span class="accordion-icon">▼</span>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Hooks, Components, Lifecycle, and API integration.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item mb-8">
+                                <button class="accordion-header">
+                                    Section 3: Backend with Node & Express
+                                    <span class="accordion-icon">▼</span>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>RESTful APIs, Middleware, and JWT Authentication.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="mb-48">
+                        <h2 class="mb-24">Instructor</h2>
+                        <div class="flex items-center gap-24">
+                            <img src="https://i.pravatar.cc/150?u=sarahm" class="w-80 h-80 rounded-full" alt="Sarah Miller">
+                            <div>
+                                <h4 class="mb-4">Sarah Miller</h4>
+                                <p class="text-secondary text-sm mb-8">Senior Full-Stack Engineer at TechFlow</p>
+                                <div class="flex gap-16 text-sm text-primary font-semibold">
+                                    <span>★ 4.9 Instructor Rating</span>
+                                    <span>24 Courses</span>
+                                    <span>150k+ Students</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Right: Pricing Sidebar -->
+                <div class="fade-in">
+                    <div class="card p-32" style="position: sticky; top: 100px;">
+                        <div style="font-size: 32px; font-weight: 700; margin-bottom: 16px;">$59.99</div>
+                        <a href="login.html" class="btn btn-primary btn-lg w-full mb-16">Enroll Now</a>
+                        <p class="text-center" style="font-size: 12px; color: var(--color-text-muted); margin-bottom: 24px;">30-Day Money-Back Guarantee</p>
+                        
+                        <h4 style="font-size: 16px; margin-bottom: 16px;">This course includes:</h4>
+                        <ul style="list-style: none; font-size: 14px; display: flex; flex-direction: column; gap: 12px;">
+                            <li>🎥 45 hours of on-demand video</li>
+                            <li>📄 12 articles & 15 downloadable resources</li>
+                            <li>🛠️ 5 Hands-on projects</li>
+                            <li>🏆 Certificate of completion</li>
+                            <li>♾️ Full lifetime access</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-dark">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo logo-footer mb-16" style="display: block;">LearnForge</a>
+                    <p style="color: #9CA3AF; font-size: 14px; max-width: 300px;">
+                        LearnForge is an advanced e-learning ecosystem designed to connect ambition with world-class education.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="courses.html">Graphic Design</a></li>
+                        <li><a href="courses.html">Development</a></li>
+                        <li><a href="courses.html">Marketing</a></li>
+                        <li><a href="courses.html">Business</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Help Center</a></li>
+                        <li><a href="contact.html">Terms of Service</a></li>
+                        <li><a href="contact.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div style="border-top: 1px solid #374151; padding-top: 32px; text-align: center; color: #6B7280; font-size: 14px;">
+                &copy; 2026 LearnForge. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

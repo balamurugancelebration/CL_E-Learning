@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | LearnForge Student</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/student-layout.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <script src="js/navigation.js"></script>
+
+    <div class="student-wrapper">
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="welcome-text">
+                    <h1 class="h1-heading" style="margin: 0;">My Profile</h1>
+                </div>
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=Alex+Johnson&background=1B7F7E&color=fff" alt="User Avatar" class="user-avatar" style="width: 44px; height: 44px;">
+                </div>
+            </header>
+
+            <!-- Full Width Profile Banner -->
+            <div class="card mb-48 p-0 overflow-hidden profile-banner-card" style="border: none; background: var(--color-navy);">
+                <div class="profile-banner-bg" style="height: 200px; background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-navy) 100%); position: relative;">
+                </div>
+                <div class="profile-header-content">
+                    <div class="profile-info-text">
+                        <h1 class="profile-name">Alex Johnson</h1>
+                        <p class="profile-tagline">Student • Product Designer</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-3 grid-tablet-1" style="gap: var(--spacing-48);">
+                <!-- Main Content (Left) -->
+                <div class="col-span-2">
+                    <h3 class="h4-heading mb-24">Learning Achievements</h3>
+                    <div class="grid grid-cols-2 grid-tablet-1 mb-48" style="gap: var(--spacing-24);">
+                        <div class="card" style="padding: var(--spacing-32); border-top: 4px solid var(--color-accent-gold);">
+                            <div style="font-size: 32px; color: var(--color-accent-gold); margin-bottom: 12px;"><i class="fas fa-trophy"></i></div>
+                            <h4 class="h3-heading" style="margin: 0;">Top 1% Learner</h4>
+                            <p class="caption">In UI/UX Design Category</p>
+                        </div>
+                        <div class="card" style="padding: var(--spacing-32); border-top: 4px solid var(--color-primary);">
+                            <div style="font-size: 32px; color: var(--color-primary); margin-bottom: 12px;"><i class="fas fa-bolt"></i></div>
+                            <h4 class="h3-heading" style="margin: 0;">12 Day Streak</h4>
+                            <p class="caption">Keep it up! Personal Best: 24 days</p>
+                        </div>
+                    </div>
+
+                    <h3 class="h4-heading mb-24">Recent Activity</h3>
+                    <div class="card p-0 overflow-hidden">
+                        <div class="activity-item" style="padding: 24px 32px; border-bottom: 1px solid var(--color-border-soft);">
+                            <div class="d-flex gap-24">
+                                <div style="width: 44px; height: 44px; flex-shrink: 0; border-radius: 50%; background: var(--color-taupe); display: flex; align-items: center; justify-content: center; color: var(--color-primary);"><i class="fas fa-play"></i></div>
+                                <div>
+                                    <p class="body-regular mb-4">Completed <strong>User Research Methods</strong> in Advanced UI/UX Mastery</p>
+                                    <p class="caption">2 hours ago</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="activity-item" style="padding: 24px 32px; border-bottom: 1px solid var(--color-border-soft);">
+                            <div class="d-flex gap-24">
+                                <div style="width: 44px; height: 44px; flex-shrink: 0; border-radius: 50%; background: var(--color-taupe); display: flex; align-items: center; justify-content: center; color: var(--color-accent-gold);"><i class="fas fa-award"></i></div>
+                                <div>
+                                    <p class="body-regular mb-4">Earned <strong>Python Data Science</strong> Certificate</p>
+                                    <p class="caption">Yesterday</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="activity-item" style="padding: 24px 32px;">
+                            <div class="d-flex gap-24">
+                                <div style="width: 44px; height: 44px; flex-shrink: 0; border-radius: 50%; background: var(--color-taupe); display: flex; align-items: center; justify-content: center; color: var(--color-purple);"><i class="fas fa-comment"></i></div>
+                                <div>
+                                    <p class="body-regular mb-4">Left a review on <strong>Digital Marketing Pro</strong></p>
+                                    <p class="caption">2 days ago</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar (Right) -->
+                <div class="col-span-1">
+                    <h3 class="h4-heading mb-24">About Me</h3>
+                    <div class="card mb-48" style="padding: var(--spacing-32);">
+                        <p class="body-regular mb-24">Passionate about creating intuitive user experiences and learning modern web technologies.</p>
+                        <div class="d-flex flex-column gap-16">
+                            <div class="d-flex align-items-center gap-12">
+                                <i class="fas fa-map-marker-alt" style="color: var(--color-primary); font-size: 16px; width: 16px; text-align: center;"></i>
+                                <span class="body-small">San Francisco, CA</span>
+                            </div>
+                            <div class="d-flex align-items-center gap-12">
+                                <i class="fas fa-envelope" style="color: var(--color-primary); font-size: 16px; width: 16px; text-align: center;"></i>
+                                <span class="body-small">alex.j@example.com</span>
+                            </div>
+                            <div class="d-flex align-items-center gap-12">
+                                <i class="fas fa-link" style="color: var(--color-primary); font-size: 16px; width: 16px; text-align: center;"></i>
+                                <a href="#" class="link-text body-small">portfolio.alex.design</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="h4-heading mb-24">Top Skills</h3>
+                    <div class="card" style="padding: var(--spacing-32);">
+                        <div class="d-flex flex-wrap gap-8">
+                            <span class="badge badge-teal">UI Design</span>
+                            <span class="badge badge-purple">UX Research</span>
+                            <span class="badge badge-primary">React</span>
+                            <span class="badge badge-warning">SEO</span>
+                            <span class="badge badge-teal">Node.js</span>
+                            <span class="badge badge-purple">Figma</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/student-logic.js"></script>
+</body>
+</html>

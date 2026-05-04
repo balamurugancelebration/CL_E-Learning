@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist | LearnForge Student</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/student-layout.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <script src="js/navigation.js"></script>
+
+    <div class="student-wrapper">
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="welcome-text">
+                    <h1 class="h1-heading" style="margin: 0;">My Wishlist</h1>
+                    <p class="body-large" style="color: var(--color-gray-dark);">You have 2 courses saved for later. Ready to start?</p>
+                </div>
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=Alex+Johnson&background=1B7F7E&color=fff" alt="User Avatar" class="user-avatar" style="width: 44px; height: 44px;">
+                </div>
+            </header>
+
+            <div class="grid grid-cols-3" id="wishlist-grid" style="gap: var(--spacing-32);">
+                <!-- Wishlist Card 1 -->
+                <div class="card course-card">
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" style="width: 100%; height: 180px; object-fit: cover;" alt="Marketing">
+                        <button class="remove-btn" style="position: absolute; top: 12px; right: 12px; background: rgba(255, 107, 107, 0.9); border: none; color: white; width: 32px; height: 32px; border-radius: 50%; cursor: pointer;"><i class="fas fa-times"></i></button>
+                    </div>
+                    <div class="card-content" style="padding: var(--spacing-20);">
+                        <span class="badge badge-warning mb-8">MARKETING</span>
+                        <h4 class="card-title mb-8">SEO & Content Strategy</h4>
+                        <p class="caption mb-16" style="color: var(--color-gray-dark);">Emily Chen • 20 Hours</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="h4-heading" style="margin: 0;">$44.99</span>
+                            <a href="course-detail.html" class="btn btn-primary btn-sm">Enroll</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wishlist Card 2 -->
+                <div class="card course-card">
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=600&q=80" style="width: 100%; height: 180px; object-fit: cover;" alt="Business">
+                        <button class="remove-btn" style="position: absolute; top: 12px; right: 12px; background: rgba(255, 107, 107, 0.9); border: none; color: white; width: 32px; height: 32px; border-radius: 50%; cursor: pointer;"><i class="fas fa-times"></i></button>
+                    </div>
+                    <div class="card-content" style="padding: var(--spacing-20);">
+                        <span class="badge badge-primary mb-8">BUSINESS</span>
+                        <h4 class="card-title mb-8">Business Strategy 101</h4>
+                        <p class="caption mb-16" style="color: var(--color-gray-dark);">Robert Wilson • 15 Hours</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="h4-heading" style="margin: 0;">$39.99</span>
+                            <a href="course-detail.html" class="btn btn-primary btn-sm">Enroll</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/student-logic.js"></script>
+    <script>
+        document.querySelectorAll('.remove-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const card = this.closest('.card');
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                setTimeout(() => card.remove(), 300);
+            });
+        });
+    </script>
+</body>
+</html>

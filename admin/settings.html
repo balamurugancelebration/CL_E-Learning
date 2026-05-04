@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings | Admin LearnForge</title>
+    <link rel="stylesheet" href="css/admin-style.css">
+</head>
+<body>
+    <div class="admin-wrapper">
+        <script src="js/admin-nav.js"></script>
+
+        <main class="main-content">
+            <div class="main-content-inner">
+                <header class="page-header">
+                    <h1 class="page-title">Platform Settings</h1>
+                </header>
+
+                <div class="settings-section">
+                    <h3 style="margin-bottom: var(--spacing-lg);">General Configuration</h3>
+                    <div class="form-group">
+                        <label class="form-label">Platform Name</label>
+                        <input type="text" class="form-input" value="LearnForge">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Support Email</label>
+                        <input type="email" class="form-input" value="support@learnforge.com">
+                    </div>
+                    <button class="btn btn-primary">Save Changes</button>
+                </div>
+
+                <div class="settings-section">
+                    <h3 style="margin-bottom: var(--spacing-lg);">System Toggles</h3>
+                    <div class="form-group">
+                        <div class="toggle-wrapper">
+                            <label class="toggle">
+                                <input type="checkbox" checked>
+                                <span class="slider"></span>
+                            </label>
+                            <div>
+                                <div class="form-label" style="margin-bottom: 0;">Maintenance Mode</div>
+                                <div style="font-size: 13px; color: var(--admin-text-muted);">Users will see a maintenance page.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="toggle-wrapper">
+                            <label class="toggle">
+                                <input type="checkbox">
+                                <span class="slider"></span>
+                            </label>
+                            <div>
+                                <div class="form-label" style="margin-bottom: 0;">New User Registration</div>
+                                <div style="font-size: 13px; color: var(--admin-text-muted);">Allow new students to sign up.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="toggle-wrapper">
+                            <label class="toggle">
+                                <input type="checkbox" checked>
+                                <span class="slider"></span>
+                            </label>
+                            <div>
+                                <div class="form-label" style="margin-bottom: 0;">Auto-approve Courses</div>
+                                <div style="font-size: 13px; color: var(--admin-text-muted);">Skip the moderation queue for trusted tutors.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/admin-logic.js"></script>
+</body>
+</html>

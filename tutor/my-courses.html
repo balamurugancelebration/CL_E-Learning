@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Courses | LearnForge Tutor</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/tutor-layout.css">
+</head>
+<body>
+    <header class="mobile-header">
+        <div class="tutor-hamburger">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </div>
+        <a href="dashboard.html" class="mobile-brand">LEARNFORGE</a>
+    </header>
+    <div class="sidebar-overlay"></div>
+    <aside class="tutor-sidebar">
+        <a href="../index.html" class="tutor-brand">LEARNFORGE</a>
+        <nav class="tutor-nav">
+            <a href="dashboard.html" class="tutor-nav-item">Dashboard Overview</a>
+            <a href="my-courses.html" class="tutor-nav-item active">My Courses</a>
+            <a href="students.html" class="tutor-nav-item">Student Directory</a>
+            <a href="earnings.html" class="tutor-nav-item">Revenue & Earnings</a>
+            <a href="profile.html" class="tutor-nav-item">Instructor Profile</a>
+            <a href="settings.html" class="tutor-nav-item">Account Settings</a>
+        </nav>
+        <div style="padding: 0 16px; margin-top: auto;">
+            <a href="../index.html" class="tutor-nav-item" style="border-top: 1px solid var(--color-border-soft); border-radius: 0; margin: 0;">Logout</a>
+        </div>
+    </aside>
+
+    <main class="tutor-main">
+        <header class="tutor-header">
+            <div class="tutor-header-content">
+                <h1 class="h1-heading">My Courses</h1>
+                <p class="body-regular">Manage and edit your educational content.</p>
+            </div>
+            <div class="tutor-header-actions">
+                <a href="course-builder.html" class="btn btn-primary">Create New Course</a>
+            </div>
+        </header>
+
+        <!-- Course List Grid -->
+        <div class="tutor-grid">
+            <!-- Course 1 -->
+            <div class="tutor-card">
+                <h3 class="h4-heading mb-8">Advanced UI/UX Mastery</h3>
+                <p class="caption mb-24">Category: Design • Level: Advanced</p>
+                
+                <div class="enrollment-stat">
+                    <span class="enrollment-label">Students Enrolled</span>
+                    <span class="enrollment-count">482</span>
+                </div>
+
+                <div class="course-card-footer">
+                    <span class="status-pill status-published">Published</span>
+                    <div class="course-action-group">
+                        <button class="btn btn-secondary-outline btn-card-action">Edit Course</button>
+                        <button class="btn btn-danger btn-card-action">Delete</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 2 -->
+            <div class="tutor-card">
+                <h3 class="h4-heading mb-8">React Fundamentals</h3>
+                <p class="caption mb-24">Category: Development • Level: Beginner</p>
+                
+                <div class="enrollment-stat">
+                    <span class="enrollment-label">Students Enrolled</span>
+                    <span class="enrollment-count">956</span>
+                </div>
+
+                <div class="course-card-footer">
+                    <span class="status-pill status-published">Published</span>
+                    <div class="course-action-group">
+                        <button class="btn btn-secondary-outline btn-card-action">Edit Course</button>
+                        <button class="btn btn-danger btn-card-action">Delete</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 3 (Draft) -->
+            <div class="tutor-card">
+                <h3 class="h4-heading mb-8">Data Science with Python</h3>
+                <p class="caption mb-24">Category: Data Science • Level: Intermediate</p>
+                
+                <div class="enrollment-stat">
+                    <span class="enrollment-label">Students Enrolled</span>
+                    <span class="enrollment-count">0</span>
+                </div>
+
+                <div class="course-card-footer">
+                    <span class="status-pill status-draft">Draft</span>
+                    <div class="course-action-group">
+                        <button class="btn btn-secondary-outline btn-card-action">Edit Draft</button>
+                        <button class="btn btn-danger btn-card-action">Discard</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 4 -->
+            <div class="tutor-card">
+                <h3 class="h4-heading mb-8">Node.js Design Patterns</h3>
+                <p class="caption mb-24">Category: Development • Level: Expert</p>
+                
+                <div class="enrollment-stat">
+                    <span class="enrollment-label">Students Enrolled</span>
+                    <span class="enrollment-count">124</span>
+                </div>
+
+                <div class="course-card-footer">
+                    <span class="status-pill status-published">Published</span>
+                    <div class="course-action-group">
+                        <button class="btn btn-secondary-outline btn-card-action">Edit Course</button>
+                        <button class="btn btn-danger btn-card-action">Delete</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/tutor-logic.js"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Directory | LearnForge Tutor</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/tutor-layout.css">
+</head>
+<body>
+    <header class="mobile-header">
+        <div class="tutor-hamburger">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </div>
+        <a href="dashboard.html" class="mobile-brand">LEARNFORGE</a>
+    </header>
+    <div class="sidebar-overlay"></div>
+    <aside class="tutor-sidebar">
+        <a href="../index.html" class="tutor-brand">LEARNFORGE</a>
+        <nav class="tutor-nav">
+            <a href="dashboard.html" class="tutor-nav-item">Dashboard Overview</a>
+            <a href="my-courses.html" class="tutor-nav-item">My Courses</a>
+            <a href="students.html" class="tutor-nav-item active">Student Directory</a>
+            <a href="earnings.html" class="tutor-nav-item">Revenue & Earnings</a>
+            <a href="profile.html" class="tutor-nav-item">Instructor Profile</a>
+            <a href="settings.html" class="tutor-nav-item">Account Settings</a>
+        </nav>
+        <div style="padding: 0 16px; margin-top: auto;">
+            <a href="../index.html" class="tutor-nav-item" style="border-top: 1px solid var(--color-border-soft); border-radius: 0; margin: 0;">Logout</a>
+        </div>
+    </aside>
+
+    <main class="tutor-main">
+        <header class="tutor-header">
+            <div class="tutor-header-content">
+                <h1 class="h1-heading">Student Directory</h1>
+                <p class="body-regular">Track student progress and engagement across your courses.</p>
+            </div>
+            <div class="tutor-header-actions">
+                <button class="btn btn-secondary-outline">Export List (CSV)</button>
+            </div>
+        </header>
+
+        <div class="tutor-card">
+            <div class="card-title-row">
+                <div class="d-flex align-items-center gap-16">
+                    <h3 class="h4-heading mb-0">All Students</h3>
+                    <span class="caption" style="background: var(--color-bg); padding: 4px 12px; border-radius: 12px; font-weight: 700;">1,482 Total</span>
+                </div>
+                <div class="d-flex gap-16">
+                    <select class="tutor-select" style="min-width: 180px;">
+                        <option>All Courses</option>
+                        <option>Advanced UI/UX Mastery</option>
+                        <option>React Fundamentals</option>
+                        <option>Node.js Design Patterns</option>
+                    </select>
+                    <input type="text" id="student-search" class="tutor-input" placeholder="Search by name...">
+                </div>
+            </div>
+
+            <div class="tutor-table-container">
+                <table class="tutor-table">
+                    <thead>
+                        <tr>
+                            <th>Student Name</th>
+                            <th>Enrolled Course</th>
+                            <th>Progress</th>
+                            <th>Last Active</th>
+                            <th class="text-right">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="d-flex flex-column">
+                                    <span style="font-weight: 600; color: var(--color-navy);">James Wilson</span>
+                                    <span class="caption">james.w@example.com</span>
+                                </div>
+                            </td>
+                            <td>Advanced UI/UX Mastery</td>
+                            <td>
+                                <div class="progress-container">
+                                    <div class="progress-track">
+                                        <div class="progress-fill" style="width: 75%;"></div>
+                                    </div>
+                                    <span class="caption">75%</span>
+                                </div>
+                            </td>
+                            <td>2 mins ago</td>
+                            <td class="text-right">
+                                <button class="btn btn-secondary-outline btn-sm" style="padding: 4px 12px;">View Details</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="d-flex flex-column">
+                                    <span style="font-weight: 600; color: var(--color-navy);">Elena Rodriguez</span>
+                                    <span class="caption">elena.r@example.com</span>
+                                </div>
+                            </td>
+                            <td>React Fundamentals</td>
+                            <td>
+                                <div class="progress-container">
+                                    <div class="progress-track">
+                                        <div class="progress-fill" style="width: 100%;"></div>
+                                    </div>
+                                    <span class="caption">100%</span>
+                                </div>
+                            </td>
+                            <td>1 hour ago</td>
+                            <td class="text-right">
+                                <button class="btn btn-secondary-outline btn-sm" style="padding: 4px 12px;">View Details</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="d-flex flex-column">
+                                    <span style="font-weight: 600; color: var(--color-navy);">Marcus Chen</span>
+                                    <span class="caption">m.chen@example.com</span>
+                                </div>
+                            </td>
+                            <td>Advanced UI/UX Mastery</td>
+                            <td>
+                                <div class="progress-container">
+                                    <div class="progress-track">
+                                        <div class="progress-fill" style="width: 12%;"></div>
+                                    </div>
+                                    <span class="caption">12%</span>
+                                </div>
+                            </td>
+                            <td>3 days ago</td>
+                            <td class="text-right">
+                                <button class="btn btn-secondary-outline btn-sm" style="padding: 4px 12px;">View Details</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="d-flex flex-column">
+                                    <span style="font-weight: 600; color: var(--color-navy);">Sarah Jenkins</span>
+                                    <span class="caption">s.jenkins@example.com</span>
+                                </div>
+                            </td>
+                            <td>Node.js Design Patterns</td>
+                            <td>
+                                <div class="progress-container">
+                                    <div class="progress-track">
+                                        <div class="progress-fill" style="width: 45%;"></div>
+                                    </div>
+                                    <span class="caption">45%</span>
+                                </div>
+                            </td>
+                            <td>Yesterday</td>
+                            <td class="text-right">
+                                <button class="btn btn-secondary-outline btn-sm" style="padding: 4px 12px;">View Details</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="d-flex flex-column">
+                                    <span style="font-weight: 600; color: var(--color-navy);">David Kim</span>
+                                    <span class="caption">dkim@example.com</span>
+                                </div>
+                            </td>
+                            <td>React Fundamentals</td>
+                            <td>
+                                <div class="progress-container">
+                                    <div class="progress-track">
+                                        <div class="progress-fill" style="width: 88%;"></div>
+                                    </div>
+                                    <span class="caption">88%</span>
+                                </div>
+                            </td>
+                            <td>5 hours ago</td>
+                            <td class="text-right">
+                                <button class="btn btn-secondary-outline btn-sm" style="padding: 4px 12px;">View Details</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-24 pagination-wrapper d-flex justify-content-between align-items-center">
+                <span class="caption">Showing 1-5 of 1,482 students</span>
+                <div class="d-flex gap-8">
+                    <button class="btn btn-secondary-outline btn-sm" disabled>Previous</button>
+                    <button class="btn btn-secondary-outline btn-sm">Next</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/tutor-logic.js"></script>
+</body>
+</html>

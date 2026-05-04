@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses Management | Admin LearnForge</title>
+    <link rel="stylesheet" href="css/admin-style.css">
+</head>
+<body>
+    <div class="admin-wrapper">
+        <script src="js/admin-nav.js"></script>
+
+        <main class="main-content">
+            <div class="main-content-inner">
+                <header class="page-header">
+                    <h1 class="page-title">Courses Management</h1>
+                    <div style="display: flex; gap: var(--spacing-md);">
+                        <input type="text" id="course-search" class="search-bar" placeholder="Search by course name...">
+                        <select id="status-filter" class="filter-select">
+                            <option value="all">All Status</option>
+                            <option value="approved">Approved</option>
+                            <option value="pending">Pending</option>
+                        </select>
+                    </div>
+                </header>
+
+                <div class="table-container">
+                    <table id="courses-table">
+                        <thead>
+                            <tr>
+                                <th>Course Title</th>
+                                <th>Instructor</th>
+                                <th>Category</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="courses-list">
+                            <tr>
+                                <td>Advanced UI Design</td>
+                                <td>Sarah Miller</td>
+                                <td>Design</td>
+                                <td><span class="badge badge-approved">Approved</span></td>
+                                <td>
+                                    <div style="display: flex; gap: var(--spacing-sm);">
+                                        <button class="btn btn-danger btn-sm action-delete">Delete</button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>JavaScript Fundamentals</td>
+                                <td>John Doe</td>
+                                <td>Development</td>
+                                <td><span class="badge badge-pending">Pending</span></td>
+                                <td>
+                                    <div style="display: flex; gap: var(--spacing-sm);">
+                                        <button class="btn btn-primary btn-sm action-approve">Approve</button>
+                                        <button class="btn btn-danger btn-sm action-reject">Reject</button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Machine Learning 101</td>
+                                <td>Prof. X</td>
+                                <td>Data Science</td>
+                                <td><span class="badge badge-approved">Approved</span></td>
+                                <td>
+                                    <div style="display: flex; gap: var(--spacing-sm);">
+                                        <button class="btn btn-danger btn-sm action-delete">Delete</button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/admin-logic.js"></script>
+</body>
+</html>

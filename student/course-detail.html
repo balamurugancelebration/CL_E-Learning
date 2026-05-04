@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Details | LearnForge Student</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/student-layout.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <script src="js/navigation.js"></script>
+
+    <div class="student-wrapper">
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="welcome-text">
+                    <h1 class="h2-heading" style="margin: 0;">Course Details</h1>
+                </div>
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=Alex+Johnson&background=1B7F7E&color=fff" alt="User Avatar" class="user-avatar" style="width: 44px; height: 44px;">
+                </div>
+            </header>
+
+            <!-- Breadcrumbs -->
+            <nav class="mb-24">
+                <p class="caption">
+                    <a href="courses.html" class="link-text" style="color: var(--color-gray-medium);">Courses</a> / 
+                    <span style="color: var(--color-navy); font-weight: 600;">Advanced UI/UX Mastery</span>
+                </p>
+            </nav>
+
+            <div class="grid grid-cols-3 grid-tablet-1" style="gap: var(--spacing-40);">
+                <!-- Left Column: Content -->
+                <div class="col-span-2">
+                    <h1 class="display-hero mb-16 course-title">Advanced UI/UX Mastery</h1>
+                    <p class="body-large mb-24" style="color: var(--color-gray-dark);">The ultimate guide to mastering user interface and user experience design from scratch to professional level.</p>
+                    
+                    <div class="d-flex flex-wrap align-items-center mb-32 gap-24">
+                        <div class="d-flex align-items-center gap-12">
+                            <img src="https://ui-avatars.com/api/?name=Alex+Johnson&background=D4A574&color=fff" style="width: 48px; height: 48px; border-radius: 50%;" alt="Instructor">
+                            <div>
+                                <p class="caption" style="margin-bottom: 2px;">Instructor</p>
+                                <p class="body-small" style="font-weight: 600; margin: 0;">Alex Johnson</p>
+                            </div>
+                        </div>
+                        <div class="divider-v mobile-hide" style="border-left: 1px solid var(--color-border-soft); height: 40px;"></div>
+                        <div>
+                            <p class="caption" style="margin-bottom: 2px;">Rating</p>
+                            <div class="d-flex align-items-center" style="gap: 4px;">
+                                <span style="font-weight: 600;">4.9</span>
+                                <div style="color: var(--color-accent-gold); font-size: 10px;">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="divider-v mobile-hide" style="border-left: 1px solid var(--color-border-soft); height: 40px;"></div>
+                        <div>
+                            <p class="caption" style="margin-bottom: 2px;">Last Updated</p>
+                            <p class="body-small" style="font-weight: 600; margin: 0;">Oct 2025</p>
+                        </div>
+                    </div>
+
+                    <div class="card mb-40 curriculum-card" style="padding: var(--spacing-32);">
+                        <h3 class="h3-heading mb-24">Curriculum</h3>
+                        
+                        <!-- Module 1 -->
+                        <div class="accordion-item mb-16 active">
+                            <button class="accordion-header">
+                                <span>Module 1: Introduction to UI/UX Design</span>
+                                <i class="fas fa-chevron-up"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <ul style="list-style: none; padding: 0; margin: 0;">
+                                    <li class="d-flex justify-content-between align-items-center mb-12 flex-wrap gap-12">
+                                        <div class="d-flex align-items-center gap-12">
+                                            <i class="fas fa-play-circle" style="color: var(--color-primary); flex-shrink: 0;"></i>
+                                            <span class="body-small">1.1 Welcome to the course</span>
+                                        </div>
+                                        <span class="caption">05:20</span>
+                                    </li>
+                                    <li class="d-flex justify-content-between align-items-center mb-12 flex-wrap gap-12">
+                                        <div class="d-flex align-items-center gap-12">
+                                            <i class="fas fa-play-circle" style="color: var(--color-primary); flex-shrink: 0;"></i>
+                                            <span class="body-small">1.2 Understanding UX Design</span>
+                                        </div>
+                                        <span class="caption">12:45</span>
+                                    </li>
+                                    <li class="d-flex justify-content-between align-items-center flex-wrap gap-12">
+                                        <div class="d-flex align-items-center gap-12">
+                                            <i class="fas fa-file-alt" style="color: var(--color-purple); flex-shrink: 0;"></i>
+                                            <span class="body-small">1.3 Quiz: Design Fundamentals</span>
+                                        </div>
+                                        <span class="caption">10 questions</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Module 2 -->
+                        <div class="accordion-item">
+                            <button class="accordion-header">
+                                <span>Module 2: User Research & Wireframing</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p class="body-small" style="padding-top: 12px;">Deep dive into user interviews, personas, and low-fidelity wireframing techniques using Figma.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Enrollment Card -->
+                <div class="enroll-col">
+                    <div class="card sticky enroll-card" style="top: 32px; padding: var(--spacing-24);">
+                        <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=600&q=80" class="w-100 mb-24" style="height: 180px; object-fit: cover; border-radius: var(--radius-6);" alt="Course Cover">
+                        <div class="price-box mb-24">
+                            <div class="d-flex align-items-center gap-12">
+                                <h2 style="margin: 0; color: var(--color-navy);">$49.99</h2>
+                                <p class="caption" style="text-decoration: line-through; margin: 0;">$99.99</p>
+                            </div>
+                            <span class="badge badge-success mt-8">50% OFF</span>
+                        </div>
+                        <button class="btn btn-primary w-100 mb-16" id="enroll-btn">Enroll Now</button>
+                        <button class="btn btn-secondary w-100 mb-24">Add to Wishlist</button>
+                        
+                        <div class="includes">
+                            <h5 class="h6-heading mb-16" style="text-transform: uppercase;">This course includes:</h5>
+                            <ul style="list-style: none; padding: 0; margin: 0;">
+                                <li class="body-small mb-12 d-flex align-items-center"><i class="fas fa-video mr-12" style="color: var(--color-primary); width: 20px;"></i> 24 hours video</li>
+                                <li class="body-small mb-12 d-flex align-items-center"><i class="fas fa-file-download mr-12" style="color: var(--color-primary); width: 20px;"></i> 12 resources</li>
+                                <li class="body-small mb-12 d-flex align-items-center"><i class="fas fa-mobile-alt mr-12" style="color: var(--color-primary); width: 20px;"></i> Mobile & TV access</li>
+                                <li class="body-small d-flex align-items-center"><i class="fas fa-certificate mr-12" style="color: var(--color-primary); width: 20px;"></i> Certificate</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/student-logic.js"></script>
+    <script>
+        // Accordion Toggle
+        document.querySelectorAll('.accordion-header').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.parentElement;
+                const icon = btn.querySelector('i');
+                const isActive = item.classList.contains('active');
+                
+                item.classList.toggle('active');
+                icon.classList.toggle('fa-chevron-down', isActive);
+                icon.classList.toggle('fa-chevron-up', !isActive);
+            });
+        });
+
+        // Enrollment Simulation
+        document.getElementById('enroll-btn').addEventListener('click', function() {
+            this.textContent = 'Enrolled ✓';
+            this.classList.remove('btn-primary');
+            this.classList.add('btn-secondary');
+            this.disabled = true;
+            
+            setTimeout(() => {
+                window.location.href = 'lesson.html';
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
